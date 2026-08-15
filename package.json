@@ -1,0 +1,12 @@
+{
+    "name": "florish-ai",
+    "version": "1.0.0",
+    "description": "Florish AI - Graphics Design and Coding Assistant",
+    "main": "server.cjs",
+    "scripts": {
+      "start": "node server.cjs"
+    },
+    "dependencies": {
+      "express": "^4.21.2"
+    }
+  }
